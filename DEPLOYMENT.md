@@ -2,6 +2,10 @@
 
 This Blueprint deploys the web app and API as one Node service. It expects a persistent MongoDB service and an already-running Hyperledger Fabric network reachable from Render. It does not create either database or Fabric infrastructure.
 
+## GitHub Pages (frontend only)
+
+The GitHub Actions workflow builds the static frontend and publishes it at `https://richyamadi.github.io/ChainCare-EHR/`. GitHub Pages does not host the API, database, or Fabric network. The sign-in and other API-backed features require the frontend to be served with a reachable backend; do not use this static URL for clinical operations.
+
 ## Before deploying
 
 - Confirm the GitHub repository is private or contains only source you intend to publish publicly. Do not commit credentials, Fabric certificates/private keys, `.env` files, patient data, research results, or screenshots.

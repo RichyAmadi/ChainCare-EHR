@@ -10,6 +10,7 @@ const securityHeaders = {
 };
 const target = process.env.API_TARGET ?? 'http://localhost:4000';
 export default defineConfig({
+  base: process.env.GITHUB_PAGES === 'true' ? '/ChainCare-EHR/' : '/',
   plugins: [react()],
   server: { port: 5173, proxy: { '/api': target } },
   preview: { port: Number(process.env.PREVIEW_PORT ?? 4173), proxy: { '/api': target }, headers: securityHeaders },
