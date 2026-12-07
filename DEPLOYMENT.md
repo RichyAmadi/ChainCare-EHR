@@ -4,7 +4,7 @@ This Blueprint deploys the web app and API as one Node service. It expects a per
 
 ## GitHub Pages (frontend only)
 
-The GitHub Actions workflow builds the static frontend and publishes it at `https://richyamadi.github.io/ChainCare-EHR/`. GitHub Pages does not host the API, database, or Fabric network. The sign-in and other API-backed features require the frontend to be served with a reachable backend; do not use this static URL for clinical operations.
+The GitHub Actions workflow builds the static frontend and publishes it at `https://richyamadi.github.io/ChainCare-EHR/`. In repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. GitHub Pages does not host the API, database, or Fabric network. The sign-in and other API-backed features require the frontend to be served with a reachable backend; do not use this static URL for clinical operations.
 
 ## Before deploying
 
